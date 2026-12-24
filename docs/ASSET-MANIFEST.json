@@ -1,6 +1,6 @@
 {
-  "index.html": "9cf0c596a7dcae19a7e98ce2c2412ce102238315bf26fd83f2d033c7dfb19094",
-  "credits.html": "9a45c251c9aeaf1c863146607a0cff187f7a3c50acc876e873a8d93dc488505f",
+  "index.html": "4756baa59b62892bf7c6cfe936cf0137a9bef2ad5bf24b51e97b953c00583a83",
+  "credits.html": "059a3df58a1bfe1b29ab8387ac6e6208e3fd14dc2f1e15dc74328e4f5ad0e2ac",
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "assets/index-B4v195as.js": "34042f58648c37510957eaac76894b2787566ce743426bfe98c68722b8e92ae5",
   "assets/basis_transcoder-VXdx5NbI.wasm": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a",
@@ -74,5 +74,9 @@
   "assets/characters/portraits/rabbit.png": "8e4fb68f603f71f2ba3b20473da8649613c8d1ce5c726f320414d9ce1ade6e18",
   "assets/characters/portraits/pink.png": "510871e232bff9814cdd245b91708520a0db5d09e4124aea2da947226127b7db",
   "assets/characters/portraits/fish.png": "45974da6abe274923245a9c8890a9ee81ead05946ac73dd80ce6fe320cb22a9e",
-  "assets/characters/portraits/player.png": "f2398a4920a3457a0238f35587e20d186a838d525fde92fa0f37a1c84b51ff0f"
+  "assets/characters/portraits/player.png": "f2398a4920a3457a0238f35587e20d186a838d525fde92fa0f37a1c84b51ff0f",
+  "milkbay.html": "d7b96ac98bef4fbdbf8ae330bdf0c49824134098ae386298e921690652d394ff",
+  "portal.css": "61da6b2327c3b6d3d4ec72274e07804b226c431b4180b0ede6b83b1f2e396cb8",
+  "portal.js": "feae0ea0f6aa6452fe6b64c7aa535d96dba750e24e6027b217bade5129e87156",
+  "portal-icon.svg": "057241ee06935e49ced8d1d0d10e5213a05f5719f3acbe27373b70c9ee8d53eb"
 }
