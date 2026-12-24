@@ -1,0 +1,48 @@
+# 暖瓦邮驿环境样板 · 来源与制作规范
+
+## 已实际下载并使用的实拍素材
+
+以下素材均从发布者官方的下载服务获取，原始文件与运行优化版本均保留 SHA-256 校验。所有素材均为 CC0 1.0；无需强制署名，仍按透明溯源规范记录。
+
+| 素材 | 作者 / 来源 | 用途 |
+|---|---|---|
+| [Leafy Grass](https://polyhaven.com/a/leafy_grass) | Charlotte Baglioni / Poly Haven | 草甸真实微纹理 |
+| [Gravel Ground 01](https://polyhaven.com/a/gravel_ground_01) | Rob Tuytel / Poly Haven | 碎石路和入口铺石 |
+| [Forest Ground 04](https://polyhaven.com/a/forest_ground_04) | Rob Tuytel（拍摄处理），Rico Cilliers（微调） / Poly Haven | 裸露林土与局部泥地 |
+| [Lichen Rock](https://polyhaven.com/a/lichen_rock) | Rico Cilliers / Poly Haven | 苔藓岩石，实时材质调整亮度偏浅灰 |
+| [Tree Bark 03](https://polyhaven.com/a/tree_bark_03) | Rob Tuytel / Poly Haven | 分叉树干真实树皮 |
+| [Leaf Set 024](https://ambientcg.com/view?id=LeafSet024) | ambientCG（Lennart Demes 项目，单项未显示单独作者） | Surface Photogrammetry，九种真实叶片图集，颜色/透明轮廓/法线/粗糙度 |
+
+- Poly Haven 官方许可：https://polyhaven.com/license 。
+- ambientCG 官方许可：https://docs.ambientcg.com/license/ 。
+- 具体上游链接、源文件哈希、运行文件大小和校验值见 `texture-manifest.json`、`leaf-atlas-manifest.json`。
+- 官方 Poly Haven API 当时返回 HTTP 403；官方 CDN 的文件实际可下载，图片尺寸通过 Pillow 检查，不将 API 不可访问误报为下载失败。
+- `original/` 保留已验证的 15 张 1K JPG 原始实拍素材。运行时使用 `public/assets/environment/` 中 WebP 1K 色彩、1K GL 法线及 512 粗糙度图；草甸的 KTX2 按设备能力解码，无编码/失败时仍用 WebGPU 的 WebP 纹理。
+- Leaf Set 024 ZIP 保留官方原包。通过其 Color 和 Opacity 合并出 1K RGBA 叶片 atlas，GL 法线和粗糙度压缩为 WebP；每个真实叶片不通过 AI 重画，保持原摄影纹理。
+
+## 原创建模和图形管线
+
+- `src/world-vegetation.ts`：固定随机种子和可编辑参数的真实枝干、逐级分叉、根系、叶片曲面、灌木模板。原始树的碰撞与位置保持，不复制东京站、原作游戏或任何不明来源模型。
+- `src/material-library.ts`：真实草甸/碎石/林土三类 PBR splat；各自使用拍摄物理宽度映射世界米数。叶片实际使用透明剪裁以及法线和粗糙度，并采用 TSL 位移产生轻微风动；避免风动整个树干。微弱叶背光亮度是视觉近似，不宣称物理级次表面散射。
+- `src/world.ts`：局部 0.5m 网格、原地形函数，原路线导航仍可达，暖瓦邮驿旧直线视觉地表在样板区改为绕行小路。模型同组实例化分割到 24m 小簇，支持视锥剔除、草叶实例密度档以及树冠真实几何 LOD。
+- 旧暖瓦屋的可见模型跳过，不与新 GLB 重叠；新邮驿范围预留，入口前有碎石铺面，靠屋墙不插入草和岩石。正式碰撞以主程序整合后的版本为准。
+- 本轮定位为局部样板而非全岛照片级复刻；远离样板的树/建筑仍使用先前风格化几何。没有使用任何东京站素材和音乐。
+
+## 重建素材
+
+已有文件无需联网即可运行，素材文件不要在每次运行时重新下载。若开发者需要重建纹理来源，先阅读授权并按顺序执行 `fetch-textures.py` 和 `optimize-textures.py`；`prepare-leaves.py` 从已保留的官方 ZIP 重建叶片 atlas，使用 Python Pillow、numpy、scipy。地图和植被几何由 TypeScript 重建，不需要 Blender 或专用引擎才能修改。
+
+## KTX2
+
+`encode-ktx.py` 用已核实官方 Khronos KTX-Software v4.4.2 编码草甸三张真实纹理（ETC1S 颜色/粗糙，UASTC 法线，完整 mipmap，sRGB/linear 色彩正确），官方 `ktx validate` 实测三张通过。官方 release：https://github.com/KhronosGroup/KTX-Software/releases/tag/v4.4.2 ，本次 Linux x86_64 tarball SHA256 `a8781bad05f9624edbf910b7f258cd0a4ba7d3e63b49ecc0a0ab440bf6a0a245`。不附开发工具二进制。运行时 Three 官方 Basis Universal transcoder，支持设备纹理压缩；若设备不可解码，WebP 纹理仍在同一 WebGPU 管线使用，绝不使用 WebGL。可参阅最终测试报告及 `qa/ktx-probe-result.json`。
+
+
+
+
+两个本地 HDR 原文件来自已有风邮谷许可明确的资源，经 MD5 再核验：
+- [Qwantani Sunrise Pure Sky](https://polyhaven.com/a/qwantani_sunrise_puresky)，Greg Zaal 与 Jarod Guest，CC0 1.0，`assets/sky/qwantani_sunrise_2k.hdr`，4,193,865 B，MD5 `b5d5244221b3571199032dae0d9d6c5c`。
+- [Kloofendal 48d Partly Cloudy Pure Sky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)，Greg Zaal 与 Jarod Guest，CC0 1.0，`assets/sky/kloofendal_48d_2k.hdr`，5,451,493 B，MD5 `2eba3a4d7eeb23cbfbeca364c97e7980`。
+- [Poly Haven 许可](https://polyhaven.com/license)。Three.js 0.187.0 MIT：包含官方 HDRLoader、GTAONode、BloomNode、FXAANode、WaterMesh。不要误认为角色原设全部适用 Three.js MIT。
+
+
+代码依赖许可证见 THREE-LICENSE.txt；KTX2 转码器许可证见 assets/environment/ktx/BASIS-LICENSE.txt。角色形象不在 CC0/MIT 范围内。

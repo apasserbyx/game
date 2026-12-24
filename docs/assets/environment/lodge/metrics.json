@@ -1,0 +1,50 @@
+{
+  "triangles": 94156,
+  "vertices": 51960,
+  "materials": 15,
+  "bakeSize": 1536,
+  "bakeSamples": 64,
+  "uvChannels": [
+    "MaterialUV",
+    "IrradianceUV"
+  ],
+  "lightmap": "Cycles DIFFUSE indirect-only no color",
+  "ambientOcclusion": "Cycles ShaderNodeAmbientOcclusion ray-traced via EMIT pass, no painted AO",
+  "sunDirectionGLTF": [
+    0.56,
+    0.54,
+    -0.68
+  ],
+  "boundsGLTF": [
+    -4.2,
+    4.2,
+    -5.72,
+    4.65
+  ],
+  "walkableY": 0.18,
+  "diffusePasses": {
+    "direct": false,
+    "indirect": true,
+    "color": false
+  },
+  "exrStorage": "half float RGB ZIP (linear)",
+  "lightmapLuminance": {
+    "min": 0.0,
+    "meanAllAtlas": 0.011880703675793912,
+    "meanNonzeroAtlas": 0.02014997485975034,
+    "max": 0.6734132688835264,
+    "nonzeroFraction": 0.5896123250325521,
+    "nonzeroP95": 0.08318737207107246
+  },
+  "aoDistanceM": 0.45,
+  "aoBakeSamples": 16,
+  "aoShaderSamples": 16,
+  "uv1": "TEXCOORD_1, non-overlapping smart-project irradiance atlas",
+  "practicalBakeLightsW": [
+    16,
+    16,
+    6
+  ],
+  "lightmapBytes": 8100343,
+  "aoBytes": 1793421
+}
