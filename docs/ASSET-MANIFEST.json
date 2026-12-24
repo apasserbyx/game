@@ -1,5 +1,5 @@
 {
-  "index.html": "03628e6ab2d1598db34407d8f417085b0f0a9fb2e8d904be455ee40eef060c78",
+  "index.html": "4a80e00847547feca7c95075ded6117ff8b535069b636779a2e21c3030290319",
   "credits.html": "059a3df58a1bfe1b29ab8387ac6e6208e3fd14dc2f1e15dc74328e4f5ad0e2ac",
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "assets/index-B4v195as.js": "34042f58648c37510957eaac76894b2787566ce743426bfe98c68722b8e92ae5",
@@ -79,7 +79,7 @@
   "portal.css": "61da6b2327c3b6d3d4ec72274e07804b226c431b4180b0ede6b83b1f2e396cb8",
   "portal.js": "feae0ea0f6aa6452fe6b64c7aa535d96dba750e24e6027b217bade5129e87156",
   "portal-icon.svg": "057241ee06935e49ced8d1d0d10e5213a05f5719f3acbe27373b70c9ee8d53eb",
-  "play/genesis/index.html": "67cacad169474d6b9b8a2e84c6e81ca6983dcff839edc5ca1eb254683e13ebfe",
+  "play/genesis/index.html": "89d4bf934c5523020badf508b8701ebc8af779396277b94d5cb9ef98259aff70",
   "play/genesis/v0.2.1/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "play/genesis/v0.2.1/assets/index-CY7p2xlv.js": "cefe33bb4667ee955fdaf4832c51a24005a7764698b603ab7586cd17ef3c7c2c",
   "play/genesis/v0.2.1/assets/index-CsyHRgn0.css": "b871b6016f9dc316f102e4e197e8ee8745088edafb4ecb951f1b9ed97edf7314",
@@ -92,7 +92,7 @@
   "play/genesis/v0.3/assets/worker-K2IkC_iu.js": "2519ed9a3aae4da5ed896298eb6852fdec1ed0ac534d2c6f92241d585be809d2",
   "play/genesis/v0.3/index.html": "c4d826c9a1136342c4a68254a343f34c100f408af856547eccc452c127c838b5",
   "play/genesis/v0.3/licenses/THREE-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
-  "play/genesis/versions.html": "80157a5211bd83f0cc11338619552507a643fa336cc92e66516843b34d548acc",
+  "play/genesis/versions.html": "40170978360c8afb6d70c2466fcdc5998b9a71971902b9d06f0d81bcc82a88fd",
   "play/genesis/v0.4/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "play/genesis/v0.4/assets/index-5nF93D0T.css": "5b1ce523822dab4cd1f27d5fd663582370a9774901a2d49661f59edda0b5d456",
   "play/genesis/v0.4/assets/index-B-nFEt2C.js": "8bf486a62c5092d369793926d89655cfa0d27d012ca581aee4d702be78c16dee",
@@ -110,5 +110,11 @@
   "play/genesis/v0.6/assets/index-eHRnO-VQ.css": "a1afb26d6c697511143a882f27bd9988d35426b612a17381c4889ed96ba9985b",
   "play/genesis/v0.6/assets/worker-DPJvtoPz.js": "bd5becac4fc2b0c36e109bead2f79def639bd59f3b0675661da07dcfc0879303",
   "play/genesis/v0.6/index.html": "981d081fd4542859a3dedb2740c13c54e21e5e6dc2aa82f13e381dfff7280600",
-  "play/genesis/v0.6/licenses/THREE-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  "play/genesis/v0.6/licenses/THREE-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+  "play/genesis/v0.6.1/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "play/genesis/v0.6.1/assets/index-BzxybIZX.js": "f53fbcd64359e8dc3253212ea61d7216bd792f66031c1d3da1fd098c4425bc2c",
+  "play/genesis/v0.6.1/assets/index-eHRnO-VQ.css": "a1afb26d6c697511143a882f27bd9988d35426b612a17381c4889ed96ba9985b",
+  "play/genesis/v0.6.1/assets/worker-DJY8GGY3.js": "1aaa6a00438420a0a6c5f7c21f0f99c7d969281e6c227b532f2b1e0e816c505c",
+  "play/genesis/v0.6.1/index.html": "23ec401abaa49c14b1fde26ae47ac3d5b87c9f987d6c46fc724349feee338a59",
+  "play/genesis/v0.6.1/licenses/THREE-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
 }
